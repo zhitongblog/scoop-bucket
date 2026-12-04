@@ -1,13 +1,13 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Free, fast, cross-platform archiver — CLI and MCP server (ZIP, RAR, 7z, tar, zstd, lz4, ISO, PKG)",
   "homepage": "https://ziplark.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zhitongblog/ziplark/releases/download/v0.6.0/ziplark-v0.6.0-x86_64-pc-windows-msvc.zip",
-      "hash": "9f55ee34252a41b55652eeb80ea74515830d94677ad321c9b3d4c62278dc216d",
-      "extract_dir": "ziplark-v0.6.0-x86_64-pc-windows-msvc"
+      "url": "https://github.com/zhitongblog/ziplark/releases/download/v0.7.0/ziplark-v0.7.0-x86_64-pc-windows-msvc.zip",
+      "hash": "d3b23f1ad985f9677c97dfbbf93bbf9ac73657dcc7b3b75a1bac4fe9f32aad26",
+      "extract_dir": "ziplark-v0.7.0-x86_64-pc-windows-msvc"
     }
   },
   "bin": [
