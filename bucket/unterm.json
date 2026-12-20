@@ -1,5 +1,5 @@
 {
-    "version": "0.76.0",
+    "version": "0.76.1",
     "description": "Terminal that AI agents can drive over MCP — GUI, unterm-cli and a headless Core.",
     "homepage": "https://github.com/zhitongblog/unterm",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhitongblog/unterm/releases/download/v0.76.0/Unterm-windows-x64-v0.76.0.zip",
-            "hash": "46fc562603eeb7022d87c8288be45b5bce8f065d864329b3ad5a093d79ce3f03"
+            "url": "https://github.com/zhitongblog/unterm/releases/download/v0.76.1/Unterm-windows-x64-v0.76.1.zip",
+            "hash": "2a97dbce3b7b31edb6e97604ddfb4c6f9de2984a21c4f8cacbf583b81b647111"
         },
         "arm64": {
-            "url": "https://github.com/zhitongblog/unterm/releases/download/v0.76.0/Unterm-windows-arm64-v0.76.0.zip",
-            "hash": "1cc771a4473107b581e97a5772f402231886aa4f9aa32b1112be3d35d177e67a"
+            "url": "https://github.com/zhitongblog/unterm/releases/download/v0.76.1/Unterm-windows-arm64-v0.76.1.zip",
+            "hash": "e635c0926c00d3068491883d310e245fe6d95db336eda005f49c22bdfbd25b97"
         }
     },
     "extract_dir": "unterm-release-stage\\unterm",
